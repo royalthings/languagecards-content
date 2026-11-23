@@ -1,0 +1,50 @@
+:root {
+  --text: #1c1c1e;
+  --muted: #6e6e73;
+  --background: #ffffff;
+  --surface: #f2f2f7;
+  --accent: #0a84ff;
+  --rule: #d1d1d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f7;
+    --muted: #98989d;
+    --background: #000000;
+    --surface: #1c1c1e;
+    --accent: #409cff;
+    --rule: #38383a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--background);
+}
+a { color: var(--accent); }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 24px 0 4px; }
+h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+.meta { color: var(--muted); margin: 0 0 20px; font-size: 0.95rem; }
+.lead { font-size: 1.1rem; padding: 14px 16px; background: var(--surface); border-radius: 12px; }
+.langs { display: flex; gap: 8px; flex-wrap: wrap; }
+.langs a {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.langs a[aria-current="true"] { background: var(--accent); color: #ffffff; }
+article + article { border-top: 1px solid var(--rule); margin-top: 40px; }
+/* With the script running only the chosen language is shown; without it all three are. */
+.js article[hidden] { display: none; }
+details { background: var(--surface); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+summary { font-weight: 600; cursor: pointer; }
+details p { margin: 8px 0 0; }
+.contact { font-size: 1.1rem; }

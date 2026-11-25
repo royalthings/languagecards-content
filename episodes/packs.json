@@ -56,6 +56,25 @@
    }
   }
  },
+ "black_friday": {
+  "cover": "ep_black_friday_thumb",
+  "packs": {
+   "en": {
+    "file": "episodes/packs/black_friday.en.aar",
+    "sha": "3fef1a553b8e7262772a3a0a0adf377794e8555b",
+    "file_sha": "4c523ea3c94a4777cf85ffea8e45ad6090154938",
+    "bytes": 2300594,
+    "count": 59
+   },
+   "es": {
+    "file": "episodes/packs/black_friday.es.aar",
+    "sha": "1417367db1864aad60b4e531d535ea8621f342f6",
+    "file_sha": "3d469d1264b3412c005ca8c281b5bc93093b891f",
+    "bytes": 2300594,
+    "count": 59
+   }
+  }
+ },
  "carlos_date": {
   "cover": "ep_carlos_date_thumb",
   "packs": {

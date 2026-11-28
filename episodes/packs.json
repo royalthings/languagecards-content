@@ -246,6 +246,25 @@
    }
   }
  },
+ "shopping": {
+  "cover": "ep_shopping_shop_gift",
+  "packs": {
+   "en": {
+    "file": "episodes/packs/shopping.en.aar",
+    "sha": "6fb72bf17cf745bae542c48d45df105c6d4c535a",
+    "file_sha": "bf5d00edaf427b8d59133ca28bab32a444ada48c",
+    "bytes": 2500107,
+    "count": 98
+   },
+   "es": {
+    "file": "episodes/packs/shopping.es.aar",
+    "sha": "4be7a7df3a6df97cfccf8c37d23ccf92766a04dd",
+    "file_sha": "07c1bcc54a31560e48a95a7be995dd48e1d7b0b9",
+    "bytes": 2500032,
+    "count": 98
+   }
+  }
+ },
  "toby_cancun": {
   "cover": "ep_toby_cancun_thumb",
   "packs": {

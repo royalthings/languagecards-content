@@ -21,16 +21,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/everyday_basics.en.aar",
-     "sha": "164a82209974310bf1349dce393afcd3a3745dac",
-     "file_sha": "cc063bb5739408d88bfd65464e6514896b4b7d29",
-     "bytes": 2562286,
+     "sha": "9be935cc60194aad9eaeb3230b95c2f8bed3eac0",
+     "file_sha": "732cc077283937f35b347ddcff7890a6875183ac",
+     "bytes": 2564775,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/everyday_basics.es.aar",
-     "sha": "0cae3829be8d0a73a84ffa5a1f40bc1a416367fb",
-     "file_sha": "d1f43e648f25b0dd3c106dab063458351e423c5f",
-     "bytes": 2562697,
+     "sha": "e1493607a5c59640fa84b074e0d8a42c8c078787",
+     "file_sha": "fe59e9ebdf5bc5cf7f8eee6ac7304565cbbac1c6",
+     "bytes": 2564993,
      "count": 100
     }
    }
@@ -55,16 +55,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/lost_passport.en.aar",
-     "sha": "78673331ed1a9b9c781af9cb65f6f8b316117fa1",
-     "file_sha": "cd8e9259284c4d96f9eca52166b09038dc65673d",
-     "bytes": 2969273,
+     "sha": "695642aae3684d1afb0d6a8f9408a0edfbbc6432",
+     "file_sha": "60bc12be3ef785570d3982a12c1a924111efb4a4",
+     "bytes": 2978881,
      "count": 82
     },
     "es": {
      "file": "episodes/packs/lost_passport.es.aar",
-     "sha": "60977910abaff0278a22cd7af2a6748251302030",
-     "file_sha": "dd06806e4c8c80e8ba3bb0bbc9408c904147c263",
-     "bytes": 2969273,
+     "sha": "bdbca59b64854366d40b37858f894aa92aff64d5",
+     "file_sha": "1305242b310ff1aec5336d1b7b46265fe4287532",
+     "bytes": 2979850,
      "count": 82
     }
    }
@@ -89,16 +89,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/at_the_airport.en.aar",
-     "sha": "942ebb6e8f14d8fd0dba0e76f51dc7954bec44f4",
-     "file_sha": "945fd79ede1e4a9731f3b52b1fac19eb373158bc",
-     "bytes": 2333034,
+     "sha": "3e5d57c82adcd8beb2257aa1ce32c4a27c691d9b",
+     "file_sha": "488d1838e27631491d949520f7b32cdf46a15fde",
+     "bytes": 2335194,
      "count": 99
     },
     "es": {
      "file": "episodes/packs/at_the_airport.es.aar",
-     "sha": "84419b386de574d4985d3865bfc9b18cffa48f28",
-     "file_sha": "9484473bb1e03ce8672ca6c346abacd17c521f06",
-     "bytes": 2333022,
+     "sha": "e6b363e156e125bf15285bfaa37bf8103a03aa84",
+     "file_sha": "c16e264c99f5c3cb38f730fb2090db7bfb67c897",
+     "bytes": 2335176,
      "count": 99
     }
    }
@@ -123,16 +123,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/toby_cancun.en.aar",
-     "sha": "63cfd6149e34cee18d932ea89487190c40b2921e",
-     "file_sha": "5961c47ff125ac90e41be3b4dea1a974a539ee98",
-     "bytes": 3178378,
+     "sha": "67df4671fce6803bb94108c8643701c58de75c2e",
+     "file_sha": "f629e297b4b0f043c4d03817f47aafce3f49fdfe",
+     "bytes": 3190398,
      "count": 80
     },
     "es": {
      "file": "episodes/packs/toby_cancun.es.aar",
-     "sha": "9d82c4a8369de4c414e6726bc93d91a54af27229",
-     "file_sha": "d7eb1200670599b0c51490bf8fb715edb9a54a8a",
-     "bytes": 3178378,
+     "sha": "4d861007d875f6990998ad121a86c81f9ddd0ff8",
+     "file_sha": "1cdd44b2a38ff2e37108fcec81242fe834420a06",
+     "bytes": 3190628,
      "count": 80
     }
    }
@@ -157,16 +157,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/grandma_cancun.en.aar",
-     "sha": "50525fac6b27878d5fdd7617c452c9bb0b5e6d2e",
-     "file_sha": "36f886fe5c40c52288aecc367b435ffd73464f81",
-     "bytes": 3179243,
+     "sha": "dc4738e5fd10b0dc3d4609e79536d5de300eecb8",
+     "file_sha": "a3a290b0b4c626cc4a4c5ebea224c0c66e0de421",
+     "bytes": 3190077,
      "count": 78
     },
     "es": {
      "file": "episodes/packs/grandma_cancun.es.aar",
-     "sha": "1a392fd44fa9babc1ebacfe6b5cb0bbab03db074",
-     "file_sha": "9b67b578017774b78372af8dbcb6d0e4794f3716",
-     "bytes": 3179243,
+     "sha": "82087570b3063c0fafb9112f65960969114e11a5",
+     "file_sha": "9a4250a49b50c4d0fa4b0279aa1e54c27b3c059b",
+     "bytes": 3190881,
      "count": 78
     }
    }
@@ -191,16 +191,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/at_the_doctor.en.aar",
-     "sha": "23bd255d5e8e393e55acd224715c90340398ffbf",
-     "file_sha": "79c610dda33ebd1ab3d492ee6a2a9a0f8b51993a",
-     "bytes": 2301585,
+     "sha": "05ed47ebeb37907be88e6b56e5b1b10ca1cbe6f7",
+     "file_sha": "db86bc85befea8ca629e044777400d2516e47844",
+     "bytes": 2303746,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/at_the_doctor.es.aar",
-     "sha": "59952981b2637534ba22416ed394f2d190fc4446",
-     "file_sha": "8e7a9bad169282ad0e20ff90ac0c003cd868ca9f",
-     "bytes": 2301628,
+     "sha": "199d60702e08a634c59229a7438bb165f3a8c726",
+     "file_sha": "5c58dde30343dfb849aa3cac9b6057511a42788a",
+     "bytes": 2304048,
      "count": 100
     }
    }
@@ -225,16 +225,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/carlos_date.en.aar",
-     "sha": "edf28be7c593cf2441293ebf7289379e2342b236",
-     "file_sha": "f6d83c8a37e530091799608dddb471b7c8c569f6",
-     "bytes": 2869851,
+     "sha": "7ef9f95873844fb7300b9f5a8451d38b28a55e89",
+     "file_sha": "e465076021e760de8213b8365668a7c2c759bb4e",
+     "bytes": 2879625,
      "count": 78
     },
     "es": {
      "file": "episodes/packs/carlos_date.es.aar",
-     "sha": "a54a06b44b30fbf0571173a5ce9ec0611ba23d53",
-     "file_sha": "0f3be0e90792dc6a9a20d9d0be1955561f10ff37",
-     "bytes": 2869851,
+     "sha": "afb17c904895c7f6940edf4aac0b2baf8679a95e",
+     "file_sha": "c8333763b5839124c8a4f3d1fcdc061eff44f953",
+     "bytes": 2880661,
      "count": 78
     }
    }
@@ -259,16 +259,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/at_work.en.aar",
-     "sha": "8d1ba6ddbb983a1e909ca75c0decb3394eb88f59",
-     "file_sha": "20401e07cbd82ac351a4cc415b4295a9cb76cb80",
-     "bytes": 2491639,
+     "sha": "cbbd5a15e1099fd75cb370f74724a0e3fe8758e0",
+     "file_sha": "1b6b10f3bf38d57f7461cdfc3ef4a1cfa82a9ccb",
+     "bytes": 2493766,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/at_work.es.aar",
-     "sha": "6d46ee2d2ac5fa513f3125f2b995ae9064984a49",
-     "file_sha": "137a25dd7fc4d64d41218592442964c1c3b8f886",
-     "bytes": 2491506,
+     "sha": "9159bdc85f805d93ae47dd4da278b7715b4f8e0b",
+     "file_sha": "aee7fc6273945395920fa9e105fe6f01652faea6",
+     "bytes": 2493929,
      "count": 100
     }
    }
@@ -293,16 +293,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/carlos_school.en.aar",
-     "sha": "61f085e734e00a0e8417ae4902399f7c92a2cc41",
-     "file_sha": "0d8f6e61dcc11cbc33a1d90f1b629e929aeeebae",
-     "bytes": 2766251,
+     "sha": "dc27053cb1278dd78bea9a8bda63d50d2e9af5e6",
+     "file_sha": "87b74ecfb64c0996b68aef36f243e97da91f752f",
+     "bytes": 2777214,
      "count": 75
     },
     "es": {
      "file": "episodes/packs/carlos_school.es.aar",
-     "sha": "91d009288add5e25026b1f8a991266d33ac11bf8",
-     "file_sha": "36b70981f59f9f33297dc9dc7971a74dff08711e",
-     "bytes": 2766251,
+     "sha": "920bbe5e17a9e0973027ebff76b77f1f123daddf",
+     "file_sha": "b64116874916f3aed4226cde1e1fac877550672c",
+     "bytes": 2778489,
      "count": 75
     }
    }
@@ -327,16 +327,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/family_and_home.en.aar",
-     "sha": "0748b4fd2b92fd006f83b58434ed916dc442e6dc",
-     "file_sha": "47d3337897f57ea9824c677354c510d8250baeab",
-     "bytes": 2401166,
+     "sha": "e0ac73e402fc80929c7047b7fb996e43f08fe482",
+     "file_sha": "42a4d0f53271705170fbdce206d55baa281b313a",
+     "bytes": 2403308,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/family_and_home.es.aar",
-     "sha": "1a2b5f51e902c9917709a40ded47a3e96aff8d6f",
-     "file_sha": "4a36c1c344e4125f2854607415b00f330431a9c2",
-     "bytes": 2401230,
+     "sha": "348db925f43abcf29f9175de31558ee5ff195233",
+     "file_sha": "fd4e2b468a0d94d0db51724a8d14019c94d472a6",
+     "bytes": 2403598,
      "count": 100
     }
    }
@@ -361,16 +361,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/valeria_visit.en.aar",
-     "sha": "0324a47c9bc26ba82b53422a492f6c3bb2219dbc",
-     "file_sha": "96e77c2fcdf6aa79213fa8875c84d5f46e7fb74e",
-     "bytes": 3361792,
+     "sha": "aba7a5ef2563b92ccf4a0e58ade23bb98b4ce195",
+     "file_sha": "f8017725c20e77a5d84fca355d718fbc4b29384b",
+     "bytes": 3374323,
      "count": 77
     },
     "es": {
      "file": "episodes/packs/valeria_visit.es.aar",
-     "sha": "8d3be94da6e31191a90e3ed13163d09291de1bfb",
-     "file_sha": "8f301a1c0719715387b74efca03410c2614e477e",
-     "bytes": 3361792,
+     "sha": "fb07cdf7021de8fcd10492e11a561cf42a3bf65d",
+     "file_sha": "c14fb26a6cde48e9dea16accde33e6785e1ec946",
+     "bytes": 3375286,
      "count": 77
     }
    }
@@ -395,16 +395,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/weather_and_seasons.en.aar",
-     "sha": "2af5b7c85d5c3ff859eb61099d83f983bfab4c8f",
-     "file_sha": "fe32126bc183d881d4c3065ff7000443d6217578",
-     "bytes": 2584351,
+     "sha": "f5347f8b91ffeb39e8b2a45ae19325beb14c1878",
+     "file_sha": "a384709adc82cd2ffb22e6d362e700f7be130322",
+     "bytes": 2586510,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/weather_and_seasons.es.aar",
-     "sha": "43ac28a07a6b9da280f106c715774ffe3b0d1018",
-     "file_sha": "842700189e04640527330728539ed01cdf243ff0",
-     "bytes": 2584316,
+     "sha": "d71b126591104d0e7d8643362abda1ca7ae2736c",
+     "file_sha": "678097b04211a7fd196b422b705f9c65580d33da",
+     "bytes": 2587076,
      "count": 100
     }
    }
@@ -429,16 +429,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/grandma_phone.en.aar",
-     "sha": "a16bdd911cfd8192f3cb77301f7f833f640cd90e",
-     "file_sha": "e3971f4300ab7b5a2c816fefb0186425fc661aad",
-     "bytes": 2785007,
+     "sha": "f266d5c173642c4947c27db6d31acc0b1fccb76f",
+     "file_sha": "1647667946f8a03778d357edc54652c9c4c1007a",
+     "bytes": 2795914,
      "count": 72
     },
     "es": {
      "file": "episodes/packs/grandma_phone.es.aar",
-     "sha": "d21318768358b1dce5a5400e75e492db0414c642",
-     "file_sha": "e0e58bca14099c944883dfd16495e8317c08e740",
-     "bytes": 2785007,
+     "sha": "249121c6e5040766e890ddb3fa7035b3a0beddfa",
+     "file_sha": "0ff37ce07c7935f45d49ccd024942fec93d6e7c9",
+     "bytes": 2796893,
      "count": 72
     }
    }
@@ -463,16 +463,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/mia_birthday.en.aar",
-     "sha": "3daadf1f8f80523fa614b3de532ee69aaefb1eaf",
-     "file_sha": "597eac4d780ac7260de6c9f1bd20c6005253137e",
-     "bytes": 2810428,
+     "sha": "d5038e2575f970caaf76a19122dc407f168d4178",
+     "file_sha": "055293daa640582f1d18ab36d07eaf612114048f",
+     "bytes": 2820640,
      "count": 68
     },
     "es": {
      "file": "episodes/packs/mia_birthday.es.aar",
-     "sha": "462c458e86b1e9aca2f7e261d4f2928d1823dc0d",
-     "file_sha": "78f64f1e9ad4ee5c5b4808f2924d9e17f59607e8",
-     "bytes": 2810428,
+     "sha": "0c9c4e6ed5676e65f36f63279f83df34cc7e88c3",
+     "file_sha": "bfb002dce3d260bead49f22a5686dd244f4dbd38",
+     "bytes": 2821676,
      "count": 68
     }
    }
@@ -497,16 +497,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/school_and_study.en.aar",
-     "sha": "93a3da9586326a67b17e0711bda7eb1c0ab917e4",
-     "file_sha": "a6e37da1151ba243fd9fd674403b0e12eef95ee0",
-     "bytes": 2674021,
+     "sha": "c09327a1186c934ee5e40de407fa6b6985c29e1d",
+     "file_sha": "8ff84ff3704eae0fed980d05a7262b97969e6833",
+     "bytes": 2676361,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/school_and_study.es.aar",
-     "sha": "18fb9e4091e8595ec8d66347aa99c525ca7d7458",
-     "file_sha": "20655f698e361d07bc0d1478677e09f39827f96e",
-     "bytes": 2673990,
+     "sha": "8d13a69b632a046b4571721d8dee6ec13701bda9",
+     "file_sha": "3790dacfd2a3f8418ad82acb4e392658def9eeab",
+     "bytes": 2676245,
      "count": 100
     }
    }
@@ -531,16 +531,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/black_friday.en.aar",
-     "sha": "3fef1a553b8e7262772a3a0a0adf377794e8555b",
-     "file_sha": "4c523ea3c94a4777cf85ffea8e45ad6090154938",
-     "bytes": 2300594,
+     "sha": "406baf461569d6cd936a89b40e869bb0819889de",
+     "file_sha": "e9dcd61dbd5dd684e47f20c04c2ac7118199494b",
+     "bytes": 2308934,
      "count": 59
     },
     "es": {
      "file": "episodes/packs/black_friday.es.aar",
-     "sha": "1417367db1864aad60b4e531d535ea8621f342f6",
-     "file_sha": "3d469d1264b3412c005ca8c281b5bc93093b891f",
-     "bytes": 2300594,
+     "sha": "da0ffba488bc924f59605c1b94accaf7910de301",
+     "file_sha": "e74f78717fa09188a43c17245a4020d39d2a66bb",
+     "bytes": 2310271,
      "count": 59
     }
    }
@@ -565,16 +565,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/shopping.en.aar",
-     "sha": "6fb72bf17cf745bae542c48d45df105c6d4c535a",
-     "file_sha": "bf5d00edaf427b8d59133ca28bab32a444ada48c",
-     "bytes": 2500107,
+     "sha": "84759160b6b86cf101f4e53d4e2bfef2afccd279",
+     "file_sha": "e048209921e8e02c5d113e80de697fc21e330734",
+     "bytes": 2502192,
      "count": 98
     },
     "es": {
      "file": "episodes/packs/shopping.es.aar",
-     "sha": "4be7a7df3a6df97cfccf8c37d23ccf92766a04dd",
-     "file_sha": "07c1bcc54a31560e48a95a7be995dd48e1d7b0b9",
-     "bytes": 2500032,
+     "sha": "1208b767fbd38d06a6936e929ed98512a1b389a8",
+     "file_sha": "ea91098c91981da0dadc06dec7bd22c34cb70501",
+     "bytes": 2502306,
      "count": 98
     }
    }

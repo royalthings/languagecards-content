@@ -189,6 +189,25 @@
    }
   }
  },
+ "leo_sick": {
+  "cover": "ep_leo_sick_thumb",
+  "packs": {
+   "en": {
+    "file": "episodes/packs/leo_sick.en.aar",
+    "sha": "bd8632cc9c07287d3dca42cda2914b68d9b7a5dd",
+    "file_sha": "faf94032a5f12861d7e3b00765b9ade71aa5c961",
+    "bytes": 2181291,
+    "count": 56
+   },
+   "es": {
+    "file": "episodes/packs/leo_sick.es.aar",
+    "sha": "b3b6c77c541115c9207fbd6a15bfebfb683d4aef",
+    "file_sha": "395c64cee77d0970633a0567ca5553e76cda2b00",
+    "bytes": 2181740,
+    "count": 56
+   }
+  }
+ },
  "lost_passport": {
   "cover": "ep_lost_passport_thumb",
   "packs": {

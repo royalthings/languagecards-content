@@ -7,14 +7,24 @@
     "sha": "3e5d57c82adcd8beb2257aa1ce32c4a27c691d9b",
     "file_sha": "488d1838e27631491d949520f7b32cdf46a15fde",
     "bytes": 2335194,
-    "count": 99
+    "count": 99,
+    "zip": {
+     "file": "episodes/packs/at_the_airport.en.zip",
+     "file_sha": "dbbf352c896ac5fe99c5f57d2359b2e3a6cea51b",
+     "bytes": 2503353
+    }
    },
    "es": {
     "file": "episodes/packs/at_the_airport.es.aar",
     "sha": "e6b363e156e125bf15285bfaa37bf8103a03aa84",
     "file_sha": "c16e264c99f5c3cb38f730fb2090db7bfb67c897",
     "bytes": 2335176,
-    "count": 99
+    "count": 99,
+    "zip": {
+     "file": "episodes/packs/at_the_airport.es.zip",
+     "file_sha": "1ed9547edeacb4b876d0c611d7928d0cb88b394d",
+     "bytes": 2503281
+    }
    }
   }
  },
@@ -26,14 +36,24 @@
     "sha": "05ed47ebeb37907be88e6b56e5b1b10ca1cbe6f7",
     "file_sha": "db86bc85befea8ca629e044777400d2516e47844",
     "bytes": 2303746,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/at_the_doctor.en.zip",
+     "file_sha": "254ac06768f85273dccaa8f02359e0573816720d",
+     "bytes": 2483678
+    }
    },
    "es": {
     "file": "episodes/packs/at_the_doctor.es.aar",
     "sha": "199d60702e08a634c59229a7438bb165f3a8c726",
     "file_sha": "5c58dde30343dfb849aa3cac9b6057511a42788a",
     "bytes": 2304048,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/at_the_doctor.es.zip",
+     "file_sha": "74d02621549d7ed7ca0b93b3212a2b410175961d",
+     "bytes": 2483664
+    }
    }
   }
  },
@@ -45,14 +65,24 @@
     "sha": "cbbd5a15e1099fd75cb370f74724a0e3fe8758e0",
     "file_sha": "1b6b10f3bf38d57f7461cdfc3ef4a1cfa82a9ccb",
     "bytes": 2493766,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/at_work.en.zip",
+     "file_sha": "c97bca8eda09f14bf75645c1fa8f36a9a31d3ece",
+     "bytes": 2671677
+    }
    },
    "es": {
     "file": "episodes/packs/at_work.es.aar",
     "sha": "9159bdc85f805d93ae47dd4da278b7715b4f8e0b",
     "file_sha": "aee7fc6273945395920fa9e105fe6f01652faea6",
     "bytes": 2493929,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/at_work.es.zip",
+     "file_sha": "e852aaea84377068b8740f0ee2385c57dae975f7",
+     "bytes": 2671758
+    }
    }
   }
  },
@@ -64,14 +94,24 @@
     "sha": "406baf461569d6cd936a89b40e869bb0819889de",
     "file_sha": "e9dcd61dbd5dd684e47f20c04c2ac7118199494b",
     "bytes": 2308934,
-    "count": 59
+    "count": 59,
+    "zip": {
+     "file": "episodes/packs/black_friday.en.zip",
+     "file_sha": "6164065a00b639b82687481d6dca5f436ffbba0e",
+     "bytes": 2289297
+    }
    },
    "es": {
     "file": "episodes/packs/black_friday.es.aar",
     "sha": "da0ffba488bc924f59605c1b94accaf7910de301",
     "file_sha": "e74f78717fa09188a43c17245a4020d39d2a66bb",
     "bytes": 2310271,
-    "count": 59
+    "count": 59,
+    "zip": {
+     "file": "episodes/packs/black_friday.es.zip",
+     "file_sha": "5010b9780464739d56021dbd2ac803f94957e383",
+     "bytes": 2289502
+    }
    }
   }
  },
@@ -83,14 +123,24 @@
     "sha": "7ef9f95873844fb7300b9f5a8451d38b28a55e89",
     "file_sha": "e465076021e760de8213b8365668a7c2c759bb4e",
     "bytes": 2879625,
-    "count": 78
+    "count": 78,
+    "zip": {
+     "file": "episodes/packs/carlos_date.en.zip",
+     "file_sha": "a10f5e9710cab542d4cfc2a799cfcd96769aac7e",
+     "bytes": 2854848
+    }
    },
    "es": {
     "file": "episodes/packs/carlos_date.es.aar",
     "sha": "afb17c904895c7f6940edf4aac0b2baf8679a95e",
     "file_sha": "c8333763b5839124c8a4f3d1fcdc061eff44f953",
     "bytes": 2880661,
-    "count": 78
+    "count": 78,
+    "zip": {
+     "file": "episodes/packs/carlos_date.es.zip",
+     "file_sha": "28ddf5bf9959a51168dae26244d53fe63d8c845c",
+     "bytes": 2855036
+    }
    }
   }
  },
@@ -102,14 +152,24 @@
     "sha": "dc27053cb1278dd78bea9a8bda63d50d2e9af5e6",
     "file_sha": "87b74ecfb64c0996b68aef36f243e97da91f752f",
     "bytes": 2777214,
-    "count": 75
+    "count": 75,
+    "zip": {
+     "file": "episodes/packs/carlos_school.en.zip",
+     "file_sha": "6471fd30f59c7e7438968178a8331977b4216f59",
+     "bytes": 2751642
+    }
    },
    "es": {
     "file": "episodes/packs/carlos_school.es.aar",
     "sha": "920bbe5e17a9e0973027ebff76b77f1f123daddf",
     "file_sha": "b64116874916f3aed4226cde1e1fac877550672c",
     "bytes": 2778489,
-    "count": 75
+    "count": 75,
+    "zip": {
+     "file": "episodes/packs/carlos_school.es.zip",
+     "file_sha": "f16f5250d59f00aadb55b5d99158dad72458f097",
+     "bytes": 2751786
+    }
    }
   }
  },
@@ -121,14 +181,24 @@
     "sha": "9be935cc60194aad9eaeb3230b95c2f8bed3eac0",
     "file_sha": "732cc077283937f35b347ddcff7890a6875183ac",
     "bytes": 2564775,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/everyday_basics.en.zip",
+     "file_sha": "f0ee93027efc56f1e773feecc042acb7a8848bac",
+     "bytes": 2738535
+    }
    },
    "es": {
     "file": "episodes/packs/everyday_basics.es.aar",
     "sha": "e1493607a5c59640fa84b074e0d8a42c8c078787",
     "file_sha": "fe59e9ebdf5bc5cf7f8eee6ac7304565cbbac1c6",
     "bytes": 2564993,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/everyday_basics.es.zip",
+     "file_sha": "1f0e0894ec5e26cbdc2f0f6d56259d4f80d72704",
+     "bytes": 2738500
+    }
    }
   }
  },
@@ -140,14 +210,24 @@
     "sha": "e0ac73e402fc80929c7047b7fb996e43f08fe482",
     "file_sha": "42a4d0f53271705170fbdce206d55baa281b313a",
     "bytes": 2403308,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/family_and_home.en.zip",
+     "file_sha": "bf48f5560b1710fa1dbd7fee754548491d7a447b",
+     "bytes": 2572880
+    }
    },
    "es": {
     "file": "episodes/packs/family_and_home.es.aar",
     "sha": "348db925f43abcf29f9175de31558ee5ff195233",
     "file_sha": "fd4e2b468a0d94d0db51724a8d14019c94d472a6",
     "bytes": 2403598,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/family_and_home.es.zip",
+     "file_sha": "efcce892f010a1d2e53cf6819b66818485edbe79",
+     "bytes": 2573032
+    }
    }
   }
  },
@@ -159,14 +239,24 @@
     "sha": "dc4738e5fd10b0dc3d4609e79536d5de300eecb8",
     "file_sha": "a3a290b0b4c626cc4a4c5ebea224c0c66e0de421",
     "bytes": 3190077,
-    "count": 78
+    "count": 78,
+    "zip": {
+     "file": "episodes/packs/grandma_cancun.en.zip",
+     "file_sha": "7fa4be378415e7f50e89128ac2cb7392f61bfcfd",
+     "bytes": 3163783
+    }
    },
    "es": {
     "file": "episodes/packs/grandma_cancun.es.aar",
     "sha": "82087570b3063c0fafb9112f65960969114e11a5",
     "file_sha": "9a4250a49b50c4d0fa4b0279aa1e54c27b3c059b",
     "bytes": 3190881,
-    "count": 78
+    "count": 78,
+    "zip": {
+     "file": "episodes/packs/grandma_cancun.es.zip",
+     "file_sha": "e324cb042084e4ac3e74ee8bd549e0ae620ab71b",
+     "bytes": 3163908
+    }
    }
   }
  },
@@ -178,14 +268,24 @@
     "sha": "f266d5c173642c4947c27db6d31acc0b1fccb76f",
     "file_sha": "1647667946f8a03778d357edc54652c9c4c1007a",
     "bytes": 2795914,
-    "count": 72
+    "count": 72,
+    "zip": {
+     "file": "episodes/packs/grandma_phone.en.zip",
+     "file_sha": "69e87139afea278e745dbc3fa6157a07d76df09a",
+     "bytes": 2770827
+    }
    },
    "es": {
     "file": "episodes/packs/grandma_phone.es.aar",
     "sha": "249121c6e5040766e890ddb3fa7035b3a0beddfa",
     "file_sha": "0ff37ce07c7935f45d49ccd024942fec93d6e7c9",
     "bytes": 2796893,
-    "count": 72
+    "count": 72,
+    "zip": {
+     "file": "episodes/packs/grandma_phone.es.zip",
+     "file_sha": "4799012a42f6b41c53926a895af896fb14565e02",
+     "bytes": 2771004
+    }
    }
   }
  },
@@ -197,14 +297,24 @@
     "sha": "bd8632cc9c07287d3dca42cda2914b68d9b7a5dd",
     "file_sha": "faf94032a5f12861d7e3b00765b9ade71aa5c961",
     "bytes": 2181291,
-    "count": 56
+    "count": 56,
+    "zip": {
+     "file": "episodes/packs/leo_sick.en.zip",
+     "file_sha": "32f444528598244ece4a506b748e420d61678742",
+     "bytes": 2162745
+    }
    },
    "es": {
     "file": "episodes/packs/leo_sick.es.aar",
     "sha": "b3b6c77c541115c9207fbd6a15bfebfb683d4aef",
     "file_sha": "395c64cee77d0970633a0567ca5553e76cda2b00",
     "bytes": 2181740,
-    "count": 56
+    "count": 56,
+    "zip": {
+     "file": "episodes/packs/leo_sick.es.zip",
+     "file_sha": "d12cd3777addea26ac9810c6f48a05dda330ca15",
+     "bytes": 2162844
+    }
    }
   }
  },
@@ -216,14 +326,24 @@
     "sha": "695642aae3684d1afb0d6a8f9408a0edfbbc6432",
     "file_sha": "60bc12be3ef785570d3982a12c1a924111efb4a4",
     "bytes": 2978881,
-    "count": 82
+    "count": 82,
+    "zip": {
+     "file": "episodes/packs/lost_passport.en.zip",
+     "file_sha": "6f5cdb491df1cb600cfeddb29f5c492fb8d5a22b",
+     "bytes": 2952999
+    }
    },
    "es": {
     "file": "episodes/packs/lost_passport.es.aar",
     "sha": "bdbca59b64854366d40b37858f894aa92aff64d5",
     "file_sha": "1305242b310ff1aec5336d1b7b46265fe4287532",
     "bytes": 2979850,
-    "count": 82
+    "count": 82,
+    "zip": {
+     "file": "episodes/packs/lost_passport.es.zip",
+     "file_sha": "25e7863632bd467237b32a0b1c0f85fbcc445b2e",
+     "bytes": 2953094
+    }
    }
   }
  },
@@ -235,14 +355,24 @@
     "sha": "d5038e2575f970caaf76a19122dc407f168d4178",
     "file_sha": "055293daa640582f1d18ab36d07eaf612114048f",
     "bytes": 2820640,
-    "count": 68
+    "count": 68,
+    "zip": {
+     "file": "episodes/packs/mia_birthday.en.zip",
+     "file_sha": "8c71c2bbb4c5283fc90a30fc67d980ec0a9f7527",
+     "bytes": 2797010
+    }
    },
    "es": {
     "file": "episodes/packs/mia_birthday.es.aar",
     "sha": "0c9c4e6ed5676e65f36f63279f83df34cc7e88c3",
     "file_sha": "bfb002dce3d260bead49f22a5686dd244f4dbd38",
     "bytes": 2821676,
-    "count": 68
+    "count": 68,
+    "zip": {
+     "file": "episodes/packs/mia_birthday.es.zip",
+     "file_sha": "3636d2e829f7624bb38fcb43bb047eb6f36e2f9c",
+     "bytes": 2797166
+    }
    }
   }
  },
@@ -254,14 +384,24 @@
     "sha": "c09327a1186c934ee5e40de407fa6b6985c29e1d",
     "file_sha": "8ff84ff3704eae0fed980d05a7262b97969e6833",
     "bytes": 2676361,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/school_and_study.en.zip",
+     "file_sha": "6572c615099b81243f4339589b4fbd1d781773ee",
+     "bytes": 2850507
+    }
    },
    "es": {
     "file": "episodes/packs/school_and_study.es.aar",
     "sha": "8d13a69b632a046b4571721d8dee6ec13701bda9",
     "file_sha": "3790dacfd2a3f8418ad82acb4e392658def9eeab",
     "bytes": 2676245,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/school_and_study.es.zip",
+     "file_sha": "32b90158eba5b7b61e8422e598686a758197ec55",
+     "bytes": 2850525
+    }
    }
   }
  },
@@ -273,14 +413,24 @@
     "sha": "84759160b6b86cf101f4e53d4e2bfef2afccd279",
     "file_sha": "e048209921e8e02c5d113e80de697fc21e330734",
     "bytes": 2502192,
-    "count": 98
+    "count": 98,
+    "zip": {
+     "file": "episodes/packs/shopping.en.zip",
+     "file_sha": "ff95889a51b005c95410aa57422e090678dee60c",
+     "bytes": 2681217
+    }
    },
    "es": {
     "file": "episodes/packs/shopping.es.aar",
     "sha": "1208b767fbd38d06a6936e929ed98512a1b389a8",
     "file_sha": "ea91098c91981da0dadc06dec7bd22c34cb70501",
     "bytes": 2502306,
-    "count": 98
+    "count": 98,
+    "zip": {
+     "file": "episodes/packs/shopping.es.zip",
+     "file_sha": "b3b705117f6fcb14a50e2b963440c197e7798fa9",
+     "bytes": 2681275
+    }
    }
   }
  },
@@ -292,14 +442,24 @@
     "sha": "67df4671fce6803bb94108c8643701c58de75c2e",
     "file_sha": "f629e297b4b0f043c4d03817f47aafce3f49fdfe",
     "bytes": 3190398,
-    "count": 80
+    "count": 80,
+    "zip": {
+     "file": "episodes/packs/toby_cancun.en.zip",
+     "file_sha": "8537dff513b3829bfff4746d4f81d9cd330eb3da",
+     "bytes": 3163019
+    }
    },
    "es": {
     "file": "episodes/packs/toby_cancun.es.aar",
     "sha": "4d861007d875f6990998ad121a86c81f9ddd0ff8",
     "file_sha": "1cdd44b2a38ff2e37108fcec81242fe834420a06",
     "bytes": 3190628,
-    "count": 80
+    "count": 80,
+    "zip": {
+     "file": "episodes/packs/toby_cancun.es.zip",
+     "file_sha": "9c12d2c6a8c9c1c5455dc5dfac8c4fe98604d94f",
+     "bytes": 3163111
+    }
    }
   }
  },
@@ -311,14 +471,24 @@
     "sha": "aba7a5ef2563b92ccf4a0e58ade23bb98b4ce195",
     "file_sha": "f8017725c20e77a5d84fca355d718fbc4b29384b",
     "bytes": 3374323,
-    "count": 77
+    "count": 77,
+    "zip": {
+     "file": "episodes/packs/valeria_visit.en.zip",
+     "file_sha": "035b55d60e207af0bb52f51593185eafa391d546",
+     "bytes": 3346174
+    }
    },
    "es": {
     "file": "episodes/packs/valeria_visit.es.aar",
     "sha": "fb07cdf7021de8fcd10492e11a561cf42a3bf65d",
     "file_sha": "c14fb26a6cde48e9dea16accde33e6785e1ec946",
     "bytes": 3375286,
-    "count": 77
+    "count": 77,
+    "zip": {
+     "file": "episodes/packs/valeria_visit.es.zip",
+     "file_sha": "7debf4aafa0ad9b22dffd0ef8012f293d6fc42a4",
+     "bytes": 3346307
+    }
    }
   }
  },
@@ -330,14 +500,24 @@
     "sha": "f5347f8b91ffeb39e8b2a45ae19325beb14c1878",
     "file_sha": "a384709adc82cd2ffb22e6d362e700f7be130322",
     "bytes": 2586510,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/weather_and_seasons.en.zip",
+     "file_sha": "ceccf1de505b06739692a7d54f52a41ebfe2a1c8",
+     "bytes": 2758881
+    }
    },
    "es": {
     "file": "episodes/packs/weather_and_seasons.es.aar",
     "sha": "d71b126591104d0e7d8643362abda1ca7ae2736c",
     "file_sha": "678097b04211a7fd196b422b705f9c65580d33da",
     "bytes": 2587076,
-    "count": 100
+    "count": 100,
+    "zip": {
+     "file": "episodes/packs/weather_and_seasons.es.zip",
+     "file_sha": "e00d14b09d8e6ae43f6258127ce2dda1b920a345",
+     "bytes": 2759129
+    }
    }
   }
  }

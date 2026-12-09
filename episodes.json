@@ -646,6 +646,40 @@
      "count": 100
     }
    }
+  },
+  {
+   "id": "grandma_driving",
+   "kind": "story",
+   "titles": {
+    "en": "Grandma Learns to Drive!",
+    "es": "¡La abuela aprende a manejar!"
+   },
+   "level": "A1–A2",
+   "videos": {
+    "es": "WwVmaZ-Ss94",
+    "en": "3ULAcSLIEQw"
+   },
+   "published": {
+    "es": "2026-12-09T13:00:00Z",
+    "en": "2026-12-09T16:00:00Z"
+   },
+   "cover": "ep_grandma_driving_thumb",
+   "packs": {
+    "en": {
+     "file": "episodes/packs/grandma_driving.en.zip",
+     "sha": "119fef95ed1c085d4c79565e1403f570e8aea9a1",
+     "file_sha": "e3aab0b8d4cc42406bc61a4ea45edaf8cb9ee89f",
+     "bytes": 2349243,
+     "count": 56
+    },
+    "es": {
+     "file": "episodes/packs/grandma_driving.es.zip",
+     "sha": "289822e6dfdce08573903a78954a10bd97422ce5",
+     "file_sha": "b08d79790cb78e60848dd6deb10c1115eed0128a",
+     "bytes": 2349192,
+     "count": 56
+    }
+   }
   }
  ]
 }

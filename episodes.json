@@ -760,6 +760,44 @@
      "count": 56
     }
    }
+  },
+  {
+   "id": "at_the_restaurant",
+   "kind": "dialogue",
+   "titles": {
+    "en": "10 Useful Spanish Conversations at a Restaurant",
+    "es": "10 Conversaciones Útiles en Inglés en el Restaurante"
+   },
+   "names": {
+    "en": "10 Useful English Conversations at a Restaurant",
+    "es": "10 Conversaciones Útiles en Español en el Restaurante"
+   },
+   "level": "A1–A2",
+   "videos": {
+    "es": "2f7es7-ikX0",
+    "en": "dnBxkW3Ti7w"
+   },
+   "published": {
+    "es": "2026-12-18T13:00:00Z",
+    "en": "2026-12-18T16:00:00Z"
+   },
+   "cover": "ep_at_the_restaurant_rest_tapas",
+   "packs": {
+    "en": {
+     "file": "episodes/packs/at_the_restaurant.en.zip",
+     "sha": "bcedf27f258f70c7a268eb278408b51a9ece0798",
+     "file_sha": "40b6701848a21ed8f2d813bc2bb08111d01a9fbe",
+     "bytes": 2813906,
+     "count": 100
+    },
+    "es": {
+     "file": "episodes/packs/at_the_restaurant.es.zip",
+     "sha": "b330585e365253d98a52211f2244645c8b1a45ea",
+     "file_sha": "836f1f045abf4fa301e2a81ec697e6e40f094d0f",
+     "bytes": 2813938,
+     "count": 100
+    }
+   }
   }
  ]
 }

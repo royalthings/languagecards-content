@@ -762,6 +762,44 @@
    }
   },
   {
+   "id": "xmas_presents",
+   "kind": "story",
+   "titles": {
+    "en": "Christmas Presents for Everyone!",
+    "es": "¡Regalos de Navidad para todos!"
+   },
+   "names": {
+    "es": "¡Regalos de Navidad para todos!",
+    "en": "Christmas Presents for Everyone!"
+   },
+   "level": "A1–A2",
+   "videos": {
+    "es": "KZ8gPBkrVpQ",
+    "en": "Ucw0oB0gB4s"
+   },
+   "published": {
+    "es": "2026-12-16T13:00:00Z",
+    "en": "2026-12-16T16:00:00Z"
+   },
+   "cover": "ep_xmas_presents_thumb",
+   "packs": {
+    "en": {
+     "file": "episodes/packs/xmas_presents.en.zip",
+     "sha": "03cda31dc8c71b31e557693a49e701e5f054f168",
+     "file_sha": "551686d5eca673e532ca5233e6af6ef6335bb55a",
+     "bytes": 2405763,
+     "count": 56
+    },
+    "es": {
+     "file": "episodes/packs/xmas_presents.es.zip",
+     "sha": "132efb0be638baa7c84a98bdc54c63b67158673d",
+     "file_sha": "967b9e142528e7b6dfafb93d1aa73f309678d0ad",
+     "bytes": 2405892,
+     "count": 56
+    }
+   }
+  },
+  {
    "id": "at_the_restaurant",
    "kind": "dialogue",
    "titles": {
@@ -785,16 +823,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/at_the_restaurant.en.zip",
-     "sha": "bcedf27f258f70c7a268eb278408b51a9ece0798",
-     "file_sha": "40b6701848a21ed8f2d813bc2bb08111d01a9fbe",
-     "bytes": 2813906,
+     "sha": "c61ac1a00001ab9c225947950351497995601c73",
+     "file_sha": "92c678c2b1283d7aa7884e58dcade9f4ba9a814f",
+     "bytes": 2813910,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/at_the_restaurant.es.zip",
-     "sha": "b330585e365253d98a52211f2244645c8b1a45ea",
-     "file_sha": "836f1f045abf4fa301e2a81ec697e6e40f094d0f",
-     "bytes": 2813938,
+     "sha": "bf2fa62ae6907a0e310fa9af8bea6c8a59cc2bb8",
+     "file_sha": "39093855b4b4c517e6e085ce0191735511e369bf",
+     "bytes": 2813942,
      "count": 100
     }
    }

@@ -838,6 +838,44 @@
    }
   },
   {
+   "id": "christmas_cancun",
+   "kind": "story",
+   "titles": {
+    "en": "Christmas in Cancún: A Big Surprise!",
+    "es": "Navidad en Cancún: ¡una gran sorpresa!"
+   },
+   "names": {
+    "es": "Navidad en Cancún: ¡una gran sorpresa!",
+    "en": "Christmas in Cancún: A Big Surprise!"
+   },
+   "level": "A1–A2",
+   "videos": {
+    "es": "QuErYX5eEkQ",
+    "en": "8wjUOucgQFU"
+   },
+   "published": {
+    "es": "2026-12-24T13:00:00Z",
+    "en": "2026-12-24T16:00:00Z"
+   },
+   "cover": "ep_christmas_cancun_thumb",
+   "packs": {
+    "en": {
+     "file": "episodes/packs/christmas_cancun.en.zip",
+     "sha": "6b8cd137c82ee3812879d71adce041e84e685192",
+     "file_sha": "596b2b63dc2a36ec69a35df1525a049596d67b27",
+     "bytes": 2479199,
+     "count": 56
+    },
+    "es": {
+     "file": "episodes/packs/christmas_cancun.es.zip",
+     "sha": "30bf8b699bb9183216b6ad8ed00ff2363b177997",
+     "file_sha": "df2eea88f736e0d9b4e89dc887be202ab09cbb0f",
+     "bytes": 2479367,
+     "count": 56
+    }
+   }
+  },
+  {
    "id": "around_town",
    "kind": "dialogue",
    "titles": {
@@ -861,16 +899,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/around_town.en.zip",
-     "sha": "1c797ffde5d005e5da11f47993caea782cde32f0",
-     "file_sha": "3cd79a448fe313f3f96692131974b641ef91ccd5",
-     "bytes": 2928758,
+     "sha": "fe7b0b4419dfc2aa6fb9fe42953ee1181b340940",
+     "file_sha": "55879614a396f4195a118270635bee4d9d51ad44",
+     "bytes": 2928752,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/around_town.es.zip",
-     "sha": "ef50467c6e57fee5c216f2db9702670e80c2bb83",
-     "file_sha": "c8fb587481cb4054a4f3ef5abe763ae2daea8a51",
-     "bytes": 2928695,
+     "sha": "a9d40f1b4afbdc2097cb7f8100d72811c7ccdacb",
+     "file_sha": "4d49f72394a4602bf4508dcd9b6bf6607f42d2e2",
+     "bytes": 2928693,
      "count": 100
     }
    }

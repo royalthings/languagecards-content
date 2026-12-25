@@ -284,6 +284,25 @@
    }
   }
  },
+ "holidays_and_celebrations": {
+  "cover": "ep_holidays_and_celebrations_cel_new_year",
+  "packs": {
+   "en": {
+    "file": "episodes/packs/holidays_and_celebrations.en.zip",
+    "sha": "3278769a272efcd30f76da7f008b79c8c739e8b2",
+    "file_sha": "57f8801a32ce5671ef21b2570df0ac0e0e8b3126",
+    "bytes": 2895960,
+    "count": 100
+   },
+   "es": {
+    "file": "episodes/packs/holidays_and_celebrations.es.zip",
+    "sha": "367dd02077eeff84db2cd463123636b59734a076",
+    "file_sha": "4f66c591ab1943211b6b0f28ff5b2f2035e6ded9",
+    "bytes": 2896090,
+    "count": 100
+   }
+  }
+ },
  "leo_sick": {
   "cover": "ep_leo_sick_thumb",
   "packs": {

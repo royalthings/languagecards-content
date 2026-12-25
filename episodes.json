@@ -912,6 +912,44 @@
      "count": 100
     }
    }
+  },
+  {
+   "id": "holidays_and_celebrations",
+   "kind": "dialogue",
+   "titles": {
+    "en": "10 Useful Spanish Conversations for Holidays & Celebrations",
+    "es": "10 Conversaciones Útiles en Inglés para Fiestas y Celebraciones"
+   },
+   "names": {
+    "en": "10 Useful English Conversations for Holidays & Celebrations",
+    "es": "10 Conversaciones Útiles en Español para Fiestas y Celebraciones"
+   },
+   "level": "A1–A2",
+   "videos": {
+    "es": "5EPPh9B8l-0",
+    "en": "68j-NWCfkpc"
+   },
+   "published": {
+    "es": "2027-01-01T13:00:00Z",
+    "en": "2027-01-01T16:00:00Z"
+   },
+   "cover": "ep_holidays_and_celebrations_cel_new_year",
+   "packs": {
+    "en": {
+     "file": "episodes/packs/holidays_and_celebrations.en.zip",
+     "sha": "3278769a272efcd30f76da7f008b79c8c739e8b2",
+     "file_sha": "57f8801a32ce5671ef21b2570df0ac0e0e8b3126",
+     "bytes": 2895960,
+     "count": 100
+    },
+    "es": {
+     "file": "episodes/packs/holidays_and_celebrations.es.zip",
+     "sha": "367dd02077eeff84db2cd463123636b59734a076",
+     "file_sha": "4f66c591ab1943211b6b0f28ff5b2f2035e6ded9",
+     "bytes": 2896090,
+     "count": 100
+    }
+   }
   }
  ]
 }

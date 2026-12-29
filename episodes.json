@@ -914,6 +914,44 @@
    }
   },
   {
+   "id": "new_year_grapes",
+   "kind": "story",
+   "titles": {
+    "en": "Twelve Grapes at Midnight!",
+    "es": "¡Doce uvas a medianoche!"
+   },
+   "names": {
+    "es": "¡Doce uvas a medianoche!",
+    "en": "Twelve Grapes at Midnight!"
+   },
+   "level": "A1–A2",
+   "videos": {
+    "es": "OPfYCC9ZH4c",
+    "en": "VrGe_4oHUPM"
+   },
+   "published": {
+    "es": "2026-12-31T13:00:00Z",
+    "en": "2026-12-31T16:00:00Z"
+   },
+   "cover": "ep_new_year_grapes_thumb",
+   "packs": {
+    "en": {
+     "file": "episodes/packs/new_year_grapes.en.zip",
+     "sha": "e114680de4d2da6154dba148d24f59461847bbdd",
+     "file_sha": "a42ded50036df5bf9035503407483edb9aa5d068",
+     "bytes": 2392262,
+     "count": 56
+    },
+    "es": {
+     "file": "episodes/packs/new_year_grapes.es.zip",
+     "sha": "570f5cf0e9d5518c959540a3618aa0e4367d92a6",
+     "file_sha": "9e26f3990e5f4490b55e5404f60ffd3bd5a6ebac",
+     "bytes": 2392408,
+     "count": 56
+    }
+   }
+  },
+  {
    "id": "holidays_and_celebrations",
    "kind": "dialogue",
    "titles": {
@@ -937,16 +975,16 @@
    "packs": {
     "en": {
      "file": "episodes/packs/holidays_and_celebrations.en.zip",
-     "sha": "3278769a272efcd30f76da7f008b79c8c739e8b2",
-     "file_sha": "57f8801a32ce5671ef21b2570df0ac0e0e8b3126",
-     "bytes": 2895960,
+     "sha": "1aa98018655fd1d3f8752d06797bba9e5b696691",
+     "file_sha": "32bc38050e5f36638670daa2d90619f1c92e4f57",
+     "bytes": 2895963,
      "count": 100
     },
     "es": {
      "file": "episodes/packs/holidays_and_celebrations.es.zip",
-     "sha": "367dd02077eeff84db2cd463123636b59734a076",
-     "file_sha": "4f66c591ab1943211b6b0f28ff5b2f2035e6ded9",
-     "bytes": 2896090,
+     "sha": "a7750022d97221007070bb37d0bc86bdc25f1725",
+     "file_sha": "3f77d39085a44f18afc6abd356548340cd50567b",
+     "bytes": 2896091,
      "count": 100
     }
    }
